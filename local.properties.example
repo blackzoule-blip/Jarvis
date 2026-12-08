@@ -1,0 +1,8 @@
+# Copy to local.properties (git-ignored). Dev convenience only: debug APKs embed these values.
+# Prefer typing the key into the app's API configuration screen instead.
+GROQ_API_KEY=
+GROQ_MODEL=
+KEYSTORE_FILE=
+KEYSTORE_PASSWORD=
+KEY_ALIAS=
+KEY_PASSWORD=
